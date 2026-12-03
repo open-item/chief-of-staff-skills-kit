@@ -1,0 +1,86 @@
+# Chief of Staff Skills Kit — Quick Start
+
+**Version 1.0 · December 2026 · Created by Ryan Foote**
+
+Four skills that make your AI assistant work like a sharp deputy who knows your principal: it preps their meetings, keeps track of every commitment, and frames decisions so they get made.
+
+**Time to set up:** about 5 minutes to install, then 10–30 minutes for the setup interview.
+
+---
+
+## What's in the kit
+
+| Skill | What it does | Try saying |
+|---|---|---|
+| **cos-setup** | Interviews you about your principal and builds their profile. Start here. | "Run setup" |
+| **cos-briefing-pack** | Short meeting briefs, or a daily or weekly pack for the calendar | "Brief Maya for tomorrow's meetings" |
+| **cos-action-ledger** | Turns meeting notes into decisions and actions with owners and dates; weekly sweep of what's slipping | "Here are my staff meeting notes — update the ledger" |
+| **cos-decision-memo** | One-page decision memos with real options, plus a red-team mode | "Help me frame the pricing decision for Maya" |
+
+The **principal profile** is what makes the kit yours. The setup interview creates it as a fifth skill, `principal-profile`, which the other three read every time. Without it they still work, but generically.
+
+---
+
+## Step 1: Install the skills
+
+### In Claude (web, desktop or mobile)
+1. Make sure **code execution and file creation** is turned on in your settings. Skills need it.
+2. Go to **Customize → Skills**.
+3. Click **+**, then **Create skill**, then **Upload a skill**.
+4. Upload `cos-setup.zip` from the `install` folder.
+5. Repeat for `cos-briefing-pack.zip`, `cos-action-ledger.zip` and `cos-decision-memo.zip`. Upload each zip separately and don't unzip them first.
+
+On a Team or Enterprise plan, your organization's owner may need to turn skills on first.
+
+### In other AI tools that support Agent Skills
+Many AI tools now read the same skill format. Copy the four folders from the `skills` folder into your tool's skills folder. For example, in Claude Code that's `~/.claude/skills/`. Check your tool's documentation for its location.
+
+---
+
+## Step 2: Run the setup interview
+
+Start a new conversation and say **"Run setup."**
+
+- Choose **quick** (about 10 minutes) or **full** (about 30 minutes, best results). You can stop and finish later.
+- **Shortcut:** share your principal's OKRs or priorities, an org chart, or a few emails they wrote. You'll get fewer questions and a better voice match.
+- You can use initials or roles instead of names.
+- **New in the role?** Say so. When you don't know an answer, it marks it and gives you a list of questions to ask your principal, a ready-made agenda for your next one-on-one.
+
+At the end you'll get a `principal-profile` skill. Install it the same way as the others.
+
+> **Keep your profile private.** It holds sensitive working context about your principal. Keep it in your personal skills; don't share it or upload it anywhere shared.
+
+---
+
+## Step 3: Try these first
+
+1. **"Brief [principal] for tomorrow's meetings."** If your calendar is connected, it reads it. If not, paste your meetings in.
+2. **"Here are my notes from [meeting]. Update the ledger."** Paste your existing tracker too, or let it start a new one.
+3. **"Help me frame a decision on [issue]."** Then try **"Red-team this."**
+
+---
+
+## Getting the most out of it
+
+- **Connect your apps.** Calendar, email and documents give the skills real material to work with. Everything also works when you paste things in.
+- **Everything is a draft.** The skills never send anything on your or your principal's behalf. You review, then you send.
+- **Refresh the profile every quarter.** Say **"Update my principal profile."** Priorities and relationships go stale fastest.
+- **When a draft misses**, tell it what was wrong. If it's a pattern ("she'd never say that"), update the profile so it sticks.
+- **Customize freely.** Each skill is plain text. Open a `SKILL.md` to change templates, lengths or checks to match how you work.
+
+---
+
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| A skill doesn't seem to kick in | Name it directly: "Use cos-briefing-pack to…" |
+| Outputs feel generic | Check that `principal-profile` is installed and turned on. |
+| Upload fails | Upload the zip as it came. It must contain the skill folder, not loose files. |
+| Drafts don't sound like your principal | Run "Update my principal profile — voice section" and share two or three real samples. |
+
+---
+
+*Chief of Staff Skills Kit v1.0, created by Ryan Foote, part of the AI for Chiefs of Staff series. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it freely, with credit. See LICENSE.md. Questions or feedback: [how to reach you].*
+
+*Outputs are drafts for your review. You're responsible for what gets sent and decided. Not affiliated with or endorsed by any AI provider.*
