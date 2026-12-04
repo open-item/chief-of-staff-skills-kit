@@ -2,7 +2,7 @@
 
 **Version 1.0 · December 2026 · Created by Ryan Foote**
 
-Four skills that make your AI assistant work like a sharp deputy who knows your principal: it preps their meetings, keeps track of every commitment, and frames decisions so they get made.
+Skills that make your AI assistant work like a sharp deputy who knows your principal: it preps their meetings, keeps track of every commitment, frames decisions so they get made and drafts in their voice.
 
 **Time to set up:** about 5 minutes to install, then 10–30 minutes for the setup interview.
 
