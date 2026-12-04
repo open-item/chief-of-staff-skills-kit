@@ -2,7 +2,7 @@
 
 **Version 1.0 · December 2026 · Created by Ryan Foote**
 
-Four skills that make your AI assistant work like a sharp deputy who knows your principal: it preps their meetings, keeps track of every commitment, and frames decisions so they get made.
+Skills that make your AI assistant work like a sharp deputy who knows your principal: it preps their meetings, keeps track of every commitment, frames decisions so they get made and drafts in their voice.
 
 **Time to set up:** about 5 minutes to install, then 10–30 minutes for the setup interview.
 
@@ -16,8 +16,9 @@ Four skills that make your AI assistant work like a sharp deputy who knows your 
 | **cos-briefing-pack** | Short meeting briefs, or a daily or weekly pack for the calendar | "Brief Maya for tomorrow's meetings" |
 | **cos-action-ledger** | Turns meeting notes into decisions and actions with owners and dates; weekly sweep of what's slipping | "Here are my staff meeting notes — update the ledger" |
 | **cos-decision-memo** | One-page decision memos with real options, plus a red-team mode | "Help me frame the pricing decision for Maya" |
+| **cos-voice-drafting** | Drafts in your principal's voice, then checks every commitment in the draft. If email is connected, it looks for where they said it | "Prep Maya's all-hands remarks and likely Q&A" |
 
-The **principal profile** is what makes the kit yours. The setup interview creates it as a fifth skill, `principal-profile`, which the other three read every time. Without it they still work, but generically.
+The **principal profile** is what makes the kit yours. The setup interview creates it as a fifth skill, `principal-profile`, which every other skill reads every time. Without it they still work, but generically.
 
 ---
 
@@ -28,12 +29,12 @@ The **principal profile** is what makes the kit yours. The setup interview creat
 2. Go to **Customize → Skills**.
 3. Click **+**, then **Create skill**, then **Upload a skill**.
 4. Upload `cos-setup.zip` from the `install` folder.
-5. Repeat for `cos-briefing-pack.zip`, `cos-action-ledger.zip` and `cos-decision-memo.zip`. Upload each zip separately and don't unzip them first.
+5. Repeat for the other zips in the `install` folder. Upload each zip separately and don't unzip them first.
 
 On a Team or Enterprise plan, your organization's owner may need to turn skills on first.
 
 ### In other AI tools that support Agent Skills
-Many AI tools now read the same skill format. Copy the four folders from the `skills` folder into your tool's skills folder. For example, in Claude Code that's `~/.claude/skills/`. Check your tool's documentation for its location.
+Many AI tools now read the same skill format. Copy the folders from the `skills` folder into your tool's skills folder. For example, in Claude Code that's `~/.claude/skills/`. Check your tool's documentation for its location.
 
 ---
 
@@ -48,6 +49,8 @@ Start a new conversation and say **"Run setup."**
 
 At the end you'll get a `principal-profile` skill. Install it the same way as the others.
 
+**Support more than one executive, or draft for others?** Say **"Add another executive."** You can choose a full profile or a five-minute short profile (their voice, main audiences and confidentiality) for someone you only write for now and then. Each executive gets their own profile, `principal-profile-[firstname]`, and the skills never mix one person's context with another's. Mention the executive's name when you ask for work: "Draft Dev's section of the all-hands."
+
 > **Keep your profile private.** It holds sensitive working context about your principal. Keep it in your personal skills; don't share it or upload it anywhere shared.
 
 ---
@@ -57,16 +60,23 @@ At the end you'll get a `principal-profile` skill. Install it the same way as th
 1. **"Brief [principal] for tomorrow's meetings."** If your calendar is connected, it reads it. If not, paste your meetings in.
 2. **"Here are my notes from [meeting]. Update the ledger."** Paste your existing tracker too, or let it start a new one.
 3. **"Help me frame a decision on [issue]."** Then try **"Red-team this."**
+4. **"Prep [principal]'s opening remarks and likely Q&A for the all-hands."** Or try a reply, an announcement or a board cover note. Check the "Before you send" note. It lists every commitment in the draft and where each one came from.
 
 ---
 
 ## Getting the most out of it
 
-- **Connect your apps.** Calendar, email and documents give the skills real material to work with. Everything also works when you paste things in.
+- **Connect your apps.** Calendar, email, chat and documents give the skills real material to work with. A connected inbox is usually yours, not your principal's, so the skills say whose mail they read. Everything also works when you paste things in.
 - **Everything is a draft.** The skills never send anything on your or your principal's behalf. You review, then you send.
 - **Refresh the profile every quarter.** Say **"Update my principal profile."** Priorities and relationships go stale fastest.
 - **When a draft misses**, tell it what was wrong. If it's a pattern ("she'd never say that"), update the profile so it sticks.
 - **Customize freely.** Each skill is plain text. Open a `SKILL.md` to change templates, lengths or checks to match how you work.
+
+---
+
+## Upgrading from v1.0
+
+Install the new zips from the `install` folder, replacing your existing copies of the kit skills. Your `principal-profile` keeps working as is. You don't need to run setup again.
 
 ---
 
@@ -81,6 +91,6 @@ At the end you'll get a `principal-profile` skill. Install it the same way as th
 
 ---
 
-*Chief of Staff Skills Kit v1.0, created by Ryan Foote, part of the AI for Chiefs of Staff series. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it freely, with credit. See LICENSE.md. Questions or feedback: [how to reach you].*
+*Chief of Staff Skills Kit v1.1, created by Ryan Foote, part of the AI for Chiefs of Staff series. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it freely, with credit. See LICENSE.md. Questions or feedback: reply to the [Open Item](https://openitem.substack.com) newsletter.*
 
 *Outputs are drafts for your review. You're responsible for what gets sent and decided. Not affiliated with or endorsed by any AI provider.*
