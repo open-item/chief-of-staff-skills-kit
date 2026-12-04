@@ -14,7 +14,7 @@ Every request that reaches the principal costs some of their attention, even the
 
 ## Start with the principal profile
 
-Load the `principal-profile` skill (or `principal-profile.md`) before triaging. For this skill the important sections are:
+Load the profile of the principal this work is for: the `principal-profile` skill, `principal-profile-[firstname]` for another executive (see "Which profile" below), or a `principal-profile.md` file before triaging. For this skill the important sections are:
 - **Section 2, Priorities,** including the "not a priority" list. These decide what's worth the principal's time.
 - **Section 3, Decision rights.** These decide who should handle each request.
 - **Section 6, Key relationships.** Some people always get through.
@@ -26,6 +26,7 @@ If there's no profile, ask the user for the principal's top three priorities and
 ### Reading the profile
 
 These conventions are the same in every skill in the kit:
+- **Which profile.** A chief of staff may keep more than one: `principal-profile` for their main principal, and `principal-profile-[firstname]` for each other executive they support or write for. Some of those are short profiles that cover only voice, key audiences and confidentiality. Use the profile of the person this work is for, matched by the name in the request. If more than one profile is installed and the request doesn't make clear whose work it is, ask before starting. Use one profile per piece of work. Never carry one executive's confidential topics, relationships or standing rules into work for another.
 - **Markers.** `_To confirm._` and `(inferred)` mean the chief of staff isn't sure yet. Don't present those items as fact. If your output depends on one, say so in the output and suggest confirming it. `_Not yet captured._` means there's no information; use this skill's defaults.
 - **Terms used here (section 1).** Use the organization's own titles and vocabulary, and avoid the mix-ups listed there. A wrong title in front of a board costs credibility.
 - **Standing rules (section 8).** Check whether any apply to what you're producing, act on them, and tell the user what you did and why.
