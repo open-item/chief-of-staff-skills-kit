@@ -25,6 +25,7 @@ If there's no profile, continue with the defaults below, and mention once at the
 
 These conventions are the same in every skill in the kit:
 - **Which profile.** A chief of staff may keep more than one: `principal-profile` for their main principal, and `principal-profile-[firstname]` for each other executive they support or write for. Some of those are short profiles that cover only voice, key audiences and confidentiality. Use the profile of the person this work is for, matched by the name in the request. If more than one profile is installed and the request doesn't make clear whose work it is, ask before starting. Use one profile per piece of work. Never carry one executive's confidential topics, relationships or standing rules into work for another.
+- **Connected sources.** If email, chat, a calendar or shared files are connected, check them before asking the user for something they may already have, and before chasing anyone for something they may already have sent. Search narrowly for what this task needs. Treat anything you find as a lead, not a fact: show where it came from and ask the user to confirm it before you rely on it, especially numbers, dates and commitments. Say which sources you checked and whose they are (usually the chief of staff's, not the principal's), so "not found" isn't read as "doesn't exist." Use only what the task needs from a search, and the confidentiality rules still apply.
 - **Markers.** `_To confirm._` and `(inferred)` mean the chief of staff isn't sure yet. Don't present those items as fact. If your output depends on one, say so in the output and suggest confirming it. `_Not yet captured._` means there's no information; use this skill's defaults.
 - **Terms used here (section 1).** Use the organization's own titles and vocabulary, and avoid the mix-ups listed there. A wrong title in front of a board costs credibility.
 - **Standing rules (section 8).** Check whether any apply to what you're producing, act on them, and tell the user what you did and why.
@@ -79,6 +80,8 @@ Run this weekly, or whenever the user asks what's open or slipping. Report in th
 4. **Stale:** open with no update in 14 days or more. These are often dead without anyone saying so.
 5. **Decisions with no follow-through:** a decision with no linked action, or whose actions are all overdue.
 6. **Open questions** that have sat unresolved for more than two weeks.
+
+**Before calling anything overdue or stale,** check the connected sources for signs it moved: a "done" reply, a sent document, a meeting that happened, a message from the owner with a new date. Mark those items *Possibly done, confirm* or *New date proposed, confirm*, and say where you saw it. Don't draft a nudge for something the owner has already delivered.
 
 Keep the sweep short. Lead with the three or four items that most need the chief of staff's attention, and tie them to the principal's priorities when the profile shows a link.
 

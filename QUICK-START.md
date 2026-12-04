@@ -66,7 +66,7 @@ At the end you'll get a `principal-profile` skill. Install it the same way as th
 
 ## Getting the most out of it
 
-- **Connect your apps.** Calendar, email, chat and documents give the skills real material to work with. A connected inbox is usually yours, not your principal's, so the skills say whose mail they read. Everything also works when you paste things in.
+- **Connect your apps.** Calendar, email, chat and documents give the skills real material to work with. The skills check them before asking you for something you already have, show you where anything they find came from, and ask you to confirm it before relying on it. A connected inbox is usually yours, not your principal's, so the skills say whose mail they read. Everything also works when you paste things in.
 - **Everything is a draft.** The skills never send anything on your or your principal's behalf. You review, then you send.
 - **Refresh the profile every quarter.** Say **"Update my principal profile."** Priorities and relationships go stale fastest.
 - **When a draft misses**, tell it what was wrong. If it's a pattern ("she'd never say that"), update the profile so it sticks.
