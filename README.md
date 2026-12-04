@@ -16,7 +16,7 @@ Generic AI tools don't know your principal, so their drafts sound like nobody an
 | **cos-briefing-pack** | Meeting briefs and daily or weekly packs, bottom line first |
 | **cos-action-ledger** | Decisions and actions from your notes, each with one owner and a date, plus a weekly sweep of what's slipping |
 | **cos-decision-memo** | One-page decision memos with real options and the dissent in plain view, plus a red-team mode |
-| **cos-voice-drafting** | Emails, notes and remarks in your principal's voice, with every promise, date and number checked before it reaches you |
+| **cos-voice-drafting** | Replies, all-hands remarks and Q&A prep, announcements and board notes in your principal's voice, with every promise, date and number checked before it reaches you |
 
 ## Get started
 
