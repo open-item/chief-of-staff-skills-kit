@@ -50,6 +50,8 @@ Start a new conversation and say **"Run setup."**
 
 At the end you'll get a `principal-profile` skill. Install it the same way as the others.
 
+**Support more than one executive, or draft for others?** Say **"Add another executive."** You can choose a full profile or a five-minute short profile (their voice, main audiences and confidentiality) for someone you only write for now and then. Each executive gets their own profile, `principal-profile-[firstname]`, and the skills never mix one person's context with another's. Mention the executive's name when you ask for work: "Draft Dev's section of the all-hands."
+
 > **Keep your profile private.** It holds sensitive working context about your principal. Keep it in your personal skills; don't share it or upload it anywhere shared.
 
 ---
@@ -71,6 +73,12 @@ At the end you'll get a `principal-profile` skill. Install it the same way as th
 - **Refresh the profile every quarter.** Say **"Update my principal profile."** Priorities and relationships go stale fastest.
 - **When a draft misses**, tell it what was wrong. If it's a pattern ("she'd never say that"), update the profile so it sticks.
 - **Customize freely.** Each skill is plain text. Open a `SKILL.md` to change templates, lengths or checks to match how you work.
+
+---
+
+## Upgrading from v1.0
+
+Install the new zips from the `install` folder, replacing your existing copies of the kit skills. Your `principal-profile` keeps working as is. You don't need to run setup again.
 
 ---
 

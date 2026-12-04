@@ -14,7 +14,7 @@ Chiefs of staff write in their principal's name constantly. A good draft does tw
 
 ## Start with the principal profile
 
-Load the `principal-profile` skill (or `principal-profile.md`) before drafting. For this skill the important sections are:
+Load the profile of the principal this work is for: the `principal-profile` skill, `principal-profile-[firstname]` for another executive (see "Which profile" below), or a `principal-profile.md` file before drafting. For this skill the important sections are:
 - **Section 5, Voice:** tone, registers, phrases they use and never use, openings and sign-offs, example passages.
 - **Section 6, Key relationships:** who the reader is to the principal, and what to handle with care.
 - **Section 2, Priorities:** what the principal would want to reinforce.
@@ -25,6 +25,7 @@ If there's no profile, ask for two or three short things the principal has writt
 ### Reading the profile
 
 These conventions are the same in every skill in the kit:
+- **Which profile.** A chief of staff may keep more than one: `principal-profile` for their main principal, and `principal-profile-[firstname]` for each other executive they support or write for. Some of those are short profiles that cover only voice, key audiences and confidentiality. Use the profile of the person this work is for, matched by the name in the request. If more than one profile is installed and the request doesn't make clear whose work it is, ask before starting. Use one profile per piece of work. Never carry one executive's confidential topics, relationships or standing rules into work for another.
 - **Markers.** `_To confirm._` and `(inferred)` mean the chief of staff isn't sure yet. Don't present those items as fact. If your output depends on one, say so in the output and suggest confirming it. `_Not yet captured._` means there's no information; use this skill's defaults.
 - **Terms used here (section 1).** Use the organization's own titles and vocabulary, and avoid the mix-ups listed there. A wrong title in front of a board costs credibility.
 - **Standing rules (section 8).** Check whether any apply to what you're producing, act on them, and tell the user what you did and why.
@@ -44,6 +45,15 @@ These are the drafts a chief of staff writes most often in the principal's name.
 - **Remarks and talking points:** an offsite kickoff, a town hall, a customer event, a toast.
 - **Recognition and personal notes:** thank-yous, a welcome for a new hire, congratulations.
 - **Posts in their name:** LinkedIn, an internal blog.
+
+## Drafting for another executive
+
+Chiefs of staff often get asked to write for someone besides their principal: the CFO's section of the all-hands, a co-founder's welcome note, a peer's announcement. Write in that person's voice, never the principal's.
+- **If they have a profile** (`principal-profile-[firstname]`, full or short), use it in place of the principal's, as "Which profile" says. Where a short profile has `_Not yet captured._`, use this skill's defaults.
+- **If they don't,** ask for two or three things they've written, ideally to the same kind of audience, and who the draft is for. Work out their voice from those samples the way setup does: openings, sentence length, hedging, sign-offs. Then draft. In "Before you send", say the voice comes from N samples and is lower confidence than a profile.
+- **Their commitments are theirs to confirm.** Flag every commitment for that executive, or whoever speaks for them, to confirm, not the chief of staff's own principal.
+- **Keep the principals separate.** Nothing from the principal's profile goes into the other executive's draft: not their confidential topics, their relationships or their plans. Organization-wide rules, such as regulated information, still apply.
+- **Afterwards,** if this executive is likely to come up again, offer once to save a short profile: "Want me to save Dev's voice as a short profile? It takes about five minutes with cos-setup." Corrections to the draft go to that executive's profile, never the principal's.
 
 ## 1. Get the brief
 
