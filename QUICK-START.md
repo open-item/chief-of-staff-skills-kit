@@ -16,7 +16,7 @@ Four skills that make your AI assistant work like a sharp deputy who knows your 
 | **cos-briefing-pack** | Short meeting briefs, or a daily or weekly pack for the calendar | "Brief Maya for tomorrow's meetings" |
 | **cos-action-ledger** | Turns meeting notes into decisions and actions with owners and dates; weekly sweep of what's slipping | "Here are my staff meeting notes — update the ledger" |
 | **cos-decision-memo** | One-page decision memos with real options, plus a red-team mode | "Help me frame the pricing decision for Maya" |
-| **cos-request-triage** | Sorts incoming requests into five buckets with a reason for each, drafts the replies, and turns your overrides into proposed rule updates | "Triage these for Maya" |
+| **cos-request-triage** | Sorts incoming requests into five buckets with a reason for each, drafts the replies, and turns your overrides into proposed rule updates. The first run sets up where requests come from: connected email, chat and calendar, or pasted in | "Triage these for Maya" |
 
 The **principal profile** is what makes the kit yours. The setup interview creates it as a fifth skill, `principal-profile`, which every other skill reads every time. Without it they still work, but generically.
 
@@ -58,12 +58,13 @@ At the end you'll get a `principal-profile` skill. Install it the same way as th
 1. **"Brief [principal] for tomorrow's meetings."** If your calendar is connected, it reads it. If not, paste your meetings in.
 2. **"Here are my notes from [meeting]. Update the ledger."** Paste your existing tracker too, or let it start a new one.
 3. **"Help me frame a decision on [issue]."** Then try **"Red-team this."**
+4. **"Triage [principal]'s requests."** The first time, it asks where requests for your principal arrive and sets up what it can read. Usually that's your own connected inbox, chat and calendar. Your principal's inbox usually isn't connected, so paste in anything from places it can't read. Every triage starts by saying what it read and what it didn't.
 
 ---
 
 ## Getting the most out of it
 
-- **Connect your apps.** Calendar, email and documents give the skills real material to work with. Everything also works when you paste things in.
+- **Connect your apps.** Calendar, email, chat and documents give the skills real material to work with. A connected inbox is usually yours, not your principal's, so the skills say whose mail they read. Everything also works when you paste things in.
 - **Everything is a draft.** The skills never send anything on your or your principal's behalf. You review, then you send.
 - **Refresh the profile every quarter.** Say **"Update my principal profile."** Priorities and relationships go stale fastest.
 - **When a draft misses**, tell it what was wrong. If it's a pattern ("she'd never say that"), update the profile so it sticks.

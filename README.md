@@ -16,7 +16,7 @@ Generic AI tools don't know your principal, so their drafts sound like nobody an
 | **cos-briefing-pack** | Meeting briefs and daily or weekly packs, bottom line first |
 | **cos-action-ledger** | Decisions and actions from your notes, each with one owner and a date, plus a weekly sweep of what's slipping |
 | **cos-decision-memo** | One-page decision memos with real options and the dissent in plain view, plus a red-team mode |
-| **cos-request-triage** | Sorts incoming requests into five buckets using your principal's decision rights, drafts every reply, and learns from your overrides once you approve |
+| **cos-request-triage** | Sorts incoming requests into five buckets using your principal's decision rights, drafts every reply, and learns from your overrides once you approve. Reads your connected email, chat and calendar, or whatever you paste in |
 
 ## Get started
 

@@ -14,6 +14,8 @@ For the fictional principal in the cos-setup example profile: Maya Okafor, CEO o
 
 ## Output
 
+**Read:** 7 requests you pasted. Your Gmail isn't connected in this conversation. **Not covered:** anything that hasn't reached you. *(After this triage, I'd offer once to set up sources so future runs can read your inbox and Maya's calendar directly.)*
+
 **MAYA'S SHORT LIST (2)**
 1. **P.S. wants 20 minutes on pricing this week.** He's on the board, and pricing over 10% is her call. Suggested: Thursday 8:30–8:50.
 2. **Recruiter asking about a board seat for her.** A personal matter only she can weigh. No reply has been drafted.

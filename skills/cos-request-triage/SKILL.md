@@ -1,6 +1,6 @@
 ---
 name: cos-request-triage
-description: Triages the requests that land on an executive's desk for their chief of staff — emails, chat messages, meeting invites, document asks, intros — sorting each into must handle, chief of staff handles, delegate, decline or defer, or needs more information, using the principal's own priorities and decision rights, then drafting the replies. The chief of staff can overrule any call, and their reasons become proposed rule updates. Use this whenever the user pastes or points to a batch of incoming asks, an inbox, a meeting request queue, or asks what the principal should take, delegate or say no to, or wants help protecting the principal's time, even if they don't say "triage."
+description: Triages the requests that land on an executive's desk for their chief of staff — emails, chat messages, meeting invites, document asks, intros — sorting each into must handle, chief of staff handles, delegate, decline or defer, or needs more information, using the principal's own priorities and decision rights, then drafting the replies. It reads connected email, chat and calendars or requests the user pastes in, and the first run sets up which sources to read. The chief of staff can overrule any call, and their reasons become proposed rule updates. Use this whenever the user pastes or points to a batch of incoming asks, an inbox, a meeting request queue, or asks what the principal should take, delegate or say no to, or wants help protecting the principal's time or setting up where triage reads requests from, even if they don't say "triage."
 license: CC-BY-4.0
 metadata:
   author: "Ryan Foote"
@@ -37,7 +37,16 @@ For triage specifically:
 
 ## 1. Gather the requests
 
-Use whatever the environment offers: a connected inbox, chat or calendar, or the requests the user pastes. For each request, capture who it's from, what they're asking for, any deadline, and the channel to reply in. If a request is ambiguous, read the thread around it before judging it.
+Triage works two ways, and the user should know which one they're getting: it **reads connected sources** (email, chat, calendar), or it **triages what the user pastes in**. Most chiefs of staff use both. Their own inbox is connected, but the principal's usually isn't.
+
+**First run: set up the sources.** If the profile's working agreement (section 10) has no "Triage sources" entry, read `references/sources-setup.md` and walk the user through it. The setup covers what's connected, where requests for the principal actually arrive, how each source will reach triage (read directly, made reachable, or pasted in), and a default time window. Save the result to the profile only after the user says yes. If they've already pasted a batch, triage it first and offer the setup at the end.
+
+**Every run:**
+- Read the saved sources for the default window (or the window the user asks for), and add anything the user pastes.
+- From inboxes and chat, keep only real asks; skip newsletters, notifications, FYIs and threads someone else is handling. See `references/sources-setup.md`.
+- **Open with one coverage line:** what was read, for what window, how many requests were found and skipped, and what wasn't covered. For example: "Not covered: Maya's inbox and texts. Paste anything from those." A gap should never be silent.
+
+For each request, capture who it's from, what they're asking for, any deadline, and the channel to reply in. If a request is ambiguous, read the thread around it before judging it.
 
 ## 2. Sort each request
 
@@ -83,6 +92,7 @@ The chief of staff often knows something the profile doesn't. When they change a
 4. **Turn the reason into a proposed rule** if it shows a missing or outdated rule. Give the section and exact wording, then ask "Yes / edit it / just this once". A one-off reason changes nothing else. Never edit the profile without a yes.
 
 ## Check before delivering
+- The coverage line says what was read and what wasn't.
 - Every request is in exactly one bucket, with a reason tied to the profile.
 - Nothing on the escalation list or from a key relationship was declined or delegated without flagging it.
 - Every delegation names a person.
