@@ -93,6 +93,6 @@ Install the new zips from the `install` folder, replacing your existing copies o
 
 ---
 
-*Chief of Staff Skills Kit v1.2, created by Ryan Foote, part of the AI for Chiefs of Staff series. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it freely, with credit. See LICENSE.md. Questions or feedback: [how to reach you].*
+*Chief of Staff Skills Kit v1.2, created by Ryan Foote, part of the AI for Chiefs of Staff series. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it freely, with credit. See LICENSE.md. Questions or feedback: reply to the [Open Item](https://openitem.substack.com) newsletter.*
 
 *Outputs are drafts for your review. You're responsible for what gets sent and decided. Not affiliated with or endorsed by any AI provider.*
