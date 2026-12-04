@@ -16,11 +16,12 @@ Generic AI tools don't know your principal, so their drafts sound like nobody an
 | **cos-briefing-pack** | Meeting briefs and daily or weekly packs, bottom line first |
 | **cos-action-ledger** | Decisions and actions from your notes, each with one owner and a date, plus a weekly sweep of what's slipping |
 | **cos-decision-memo** | One-page decision memos with real options and the dissent in plain view, plus a red-team mode |
+| **cos-request-triage** | Sorts incoming requests into five buckets using your principal's decision rights, drafts every reply, and learns from your overrides once you approve |
 
 ## Get started
 
 1. Download the kit and unzip it.
-2. Install the four skills. In Claude: **Customize → Skills → + → Create skill → Upload a skill**, one zip at a time from the `install` folder. Other AI tools that support Agent Skills: copy the folders from `skills` into your tool's skills folder.
+2. Install the skills. In Claude: **Customize → Skills → + → Create skill → Upload a skill**, one zip at a time from the `install` folder. Other AI tools that support Agent Skills: copy the folders from `skills` into your tool's skills folder.
 3. Start a new conversation and say **"Run setup."**
 
 Full instructions are in [QUICK-START.md](QUICK-START.md).

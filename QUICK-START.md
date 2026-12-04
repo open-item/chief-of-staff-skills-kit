@@ -16,8 +16,9 @@ Four skills that make your AI assistant work like a sharp deputy who knows your 
 | **cos-briefing-pack** | Short meeting briefs, or a daily or weekly pack for the calendar | "Brief Maya for tomorrow's meetings" |
 | **cos-action-ledger** | Turns meeting notes into decisions and actions with owners and dates; weekly sweep of what's slipping | "Here are my staff meeting notes — update the ledger" |
 | **cos-decision-memo** | One-page decision memos with real options, plus a red-team mode | "Help me frame the pricing decision for Maya" |
+| **cos-request-triage** | Sorts incoming requests into five buckets with a reason for each, drafts the replies, and turns your overrides into proposed rule updates | "Triage these for Maya" |
 
-The **principal profile** is what makes the kit yours. The setup interview creates it as a fifth skill, `principal-profile`, which the other three read every time. Without it they still work, but generically.
+The **principal profile** is what makes the kit yours. The setup interview creates it as a fifth skill, `principal-profile`, which every other skill reads every time. Without it they still work, but generically.
 
 ---
 
@@ -28,12 +29,12 @@ The **principal profile** is what makes the kit yours. The setup interview creat
 2. Go to **Customize → Skills**.
 3. Click **+**, then **Create skill**, then **Upload a skill**.
 4. Upload `cos-setup.zip` from the `install` folder.
-5. Repeat for `cos-briefing-pack.zip`, `cos-action-ledger.zip` and `cos-decision-memo.zip`. Upload each zip separately and don't unzip them first.
+5. Repeat for the other zips in the `install` folder. Upload each zip separately and don't unzip them first.
 
 On a Team or Enterprise plan, your organization's owner may need to turn skills on first.
 
 ### In other AI tools that support Agent Skills
-Many AI tools now read the same skill format. Copy the four folders from the `skills` folder into your tool's skills folder. For example, in Claude Code that's `~/.claude/skills/`. Check your tool's documentation for its location.
+Many AI tools now read the same skill format. Copy the folders from the `skills` folder into your tool's skills folder. For example, in Claude Code that's `~/.claude/skills/`. Check your tool's documentation for its location.
 
 ---
 
