@@ -1,6 +1,6 @@
 ---
 name: cos-voice-drafting
-description: Drafts writing in an executive's own voice for their chief of staff — emails, replies, all-staff notes, memos, board and investor notes, talking points, remarks and posts — using the principal profile's voice, audience and confidentiality rules, then checks the draft for anything it commits the principal to. Use this whenever the user asks to draft, write, ghostwrite, reply or respond for or as their principal, to make something sound like them, to rewrite a draft in their voice, or to check whether a draft sounds like them, even if they don't say "voice."
+description: Drafts writing in an executive's own voice for their chief of staff — email replies, all-staff notes, all-hands remarks and Q&A prep, announcements, board and investor notes, talking points, toasts, thank-you notes and posts — using the principal profile's voice, audience and confidentiality rules, then checks the draft for anything it commits the principal to. Use this whenever the user asks to draft, write, ghostwrite, reply or respond for or as their principal, to make something sound like them, to rewrite a draft in their voice, or to check whether a draft sounds like them, even if they don't say "voice."
 license: CC-BY-4.0
 metadata:
   author: "Ryan Foote"
@@ -33,6 +33,17 @@ These conventions are the same in every skill in the kit:
 For drafts specifically:
 - **If the voice section is mostly `_To confirm._`,** draft anyway, keep the style plain and restrained, and say the voice match is provisional. Restraint is a safer miss than a confident wrong voice.
 - **Standing rules often decide timing and order,** not just content. "Cabinet hears it before campus does" means an all-campus note can't go before cabinet has been told; say so in the delivery note.
+
+## Where chiefs of staff use it
+
+These are the drafts a chief of staff writes most often in the principal's name. `references/use-cases.md` has what to ask for, which register to use, and what to watch for in each one. Read the matching section before drafting.
+- **Replies in their name:** to a direct report, a customer escalation, a board member's question.
+- **All-hands prep:** opening remarks, likely questions with answers, and the follow-up note.
+- **Announcements:** a new leader, a reorg, a missed quarter. Who hears first matters as much as the words.
+- **Board and investor notes:** the cover note for the pre-read, the monthly investor update.
+- **Remarks and talking points:** an offsite kickoff, a town hall, a customer event, a toast.
+- **Recognition and personal notes:** thank-yous, a welcome for a new hire, congratulations.
+- **Posts in their name:** LinkedIn, an internal blog.
 
 ## 1. Get the brief
 
