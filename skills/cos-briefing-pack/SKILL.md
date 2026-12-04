@@ -4,7 +4,7 @@ description: Builds meeting briefs for an executive, prepared by their chief of 
 license: CC-BY-4.0
 metadata:
   author: "Ryan Foote"
-  version: "1.0"
+  version: "1.1"
   kit: "Chief of Staff Skills Kit"
 ---
 
@@ -14,13 +14,14 @@ A good brief lets the principal walk into a meeting in two minutes knowing why t
 
 ## Start with the principal profile
 
-Load the `principal-profile` skill (or a `principal-profile.md` file, if that's how the user keeps it) before drafting. It tells you their priorities, how long a brief can be, when they read, their key relationships and their pet peeves. Let it override the defaults below — if the profile says briefs fit on one phone screen, they fit on one phone screen.
+Load the profile of the principal this work is for: the `principal-profile` skill, `principal-profile-[firstname]` for another executive (see "Which profile" below), or a `principal-profile.md` file before drafting. It tells you their priorities, how long a brief can be, when they read, their key relationships and their pet peeves. Let it override the defaults below — if the profile says briefs fit on one phone screen, they fit on one phone screen.
 
 If there's no profile, continue with the defaults, and mention once at the end that running cos-setup would tailor future briefs.
 
 ### Reading the profile
 
 These conventions are the same in every skill in the kit:
+- **Which profile.** A chief of staff may keep more than one: `principal-profile` for their main principal, and `principal-profile-[firstname]` for each other executive they support or write for. Some of those are short profiles that cover only voice, key audiences and confidentiality. Use the profile of the person this work is for, matched by the name in the request. If more than one profile is installed and the request doesn't make clear whose work it is, ask before starting. Use one profile per piece of work. Never carry one executive's confidential topics, relationships or standing rules into work for another.
 - **Markers.** `_To confirm._` and `(inferred)` mean the chief of staff isn't sure yet. Don't present those items as fact. If your output depends on one, say so in the output and suggest confirming it. `_Not yet captured._` means there's no information; use this skill's defaults.
 - **Terms used here (section 1).** Use the organization's own titles and vocabulary, and avoid the mix-ups listed there. A wrong title in front of a board costs credibility.
 - **Standing rules (section 8).** Check whether any apply to what you're producing, act on them, and tell the user what you did and why.

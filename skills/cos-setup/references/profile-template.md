@@ -1,6 +1,6 @@
 # Principal profile template
 
-This is the structure of the `principal-profile` skill that cos-setup generates. Every other skill in the kit reads it, so keep the section headings exactly as written: the other skills look for them by name.
+This is the structure of the `principal-profile` skill that cos-setup generates. For an additional executive, the skill is named `principal-profile-[firstname]` and uses the same structure. A short profile fills only sections 1, 5, 6, 9 and the confirmation line in 10, and marks the rest `_Not yet captured._`. Every other skill in the kit reads it, so keep the section headings exactly as written: the other skills look for them by name.
 
 Fill each section in the user's own words where possible. Specific beats general: "Reads briefs on her phone between 6 and 7 a.m., so nothing over one screen" is useful; "Prefers concise communication" is not. Leave a section as `_Not yet captured._` rather than inventing content.
 
