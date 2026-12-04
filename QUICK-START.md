@@ -16,6 +16,7 @@ Four skills that make your AI assistant work like a sharp deputy who knows your 
 | **cos-briefing-pack** | Short meeting briefs, or a daily or weekly pack for the calendar | "Brief Maya for tomorrow's meetings" |
 | **cos-action-ledger** | Turns meeting notes into decisions and actions with owners and dates; weekly sweep of what's slipping | "Here are my staff meeting notes — update the ledger" |
 | **cos-decision-memo** | One-page decision memos with real options, plus a red-team mode | "Help me frame the pricing decision for Maya" |
+| **cos-voice-drafting** | Drafts in your principal's voice, then checks every commitment in the draft. If email is connected, it looks for where they said it | "Draft Maya's all-staff note on Q4" |
 | **cos-request-triage** | Sorts incoming requests into five buckets with a reason for each, drafts the replies, and turns your overrides into proposed rule updates. The first run sets up where requests come from: connected email, chat and calendar, or pasted in | "Triage these for Maya" |
 
 The **principal profile** is what makes the kit yours. The setup interview creates it as a fifth skill, `principal-profile`, which every other skill reads every time. Without it they still work, but generically.
@@ -58,7 +59,8 @@ At the end you'll get a `principal-profile` skill. Install it the same way as th
 1. **"Brief [principal] for tomorrow's meetings."** If your calendar is connected, it reads it. If not, paste your meetings in.
 2. **"Here are my notes from [meeting]. Update the ledger."** Paste your existing tracker too, or let it start a new one.
 3. **"Help me frame a decision on [issue]."** Then try **"Red-team this."**
-4. **"Triage [principal]'s requests."** The first time, it asks where requests for your principal arrive and sets up what it can read. Usually that's your own connected inbox, chat and calendar. Your principal's inbox usually isn't connected, so paste in anything from places it can't read. Every triage starts by saying what it read and what it didn't.
+4. **"Draft [principal]'s reply to [message]."** Check the "Before you send" note. It lists every commitment in the draft and where each one came from.
+5. **"Triage [principal]'s requests."** The first time, it asks where requests for your principal arrive and sets up what it can read. Usually that's your own connected inbox, chat and calendar. Your principal's inbox usually isn't connected, so paste in anything from places it can't read. Every triage starts by saying what it read and what it didn't.
 
 ---
 
@@ -83,6 +85,6 @@ At the end you'll get a `principal-profile` skill. Install it the same way as th
 
 ---
 
-*Chief of Staff Skills Kit v1.0, created by Ryan Foote, part of the AI for Chiefs of Staff series. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it freely, with credit. See LICENSE.md. Questions or feedback: [how to reach you].*
+*Chief of Staff Skills Kit v1.2, created by Ryan Foote, part of the AI for Chiefs of Staff series. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it freely, with credit. See LICENSE.md. Questions or feedback: [how to reach you].*
 
 *Outputs are drafts for your review. You're responsible for what gets sent and decided. Not affiliated with or endorsed by any AI provider.*
