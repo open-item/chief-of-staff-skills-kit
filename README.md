@@ -24,6 +24,8 @@ Generic AI tools don't know your principal, so their drafts sound like nobody an
 2. Install the skills. In Claude: **Customize → Skills → + → Create skill → Upload a skill**, one zip at a time from the `install` folder. Other AI tools that support Agent Skills: copy the folders from `skills` into your tool's skills folder.
 3. Start a new conversation and say **"Run setup."**
 
+Support more than one executive? Setup can add a profile for each, including a five-minute short profile for someone you only draft for now and then.
+
 Full instructions are in [QUICK-START.md](QUICK-START.md).
 
 ## Guardrails
