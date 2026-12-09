@@ -1,6 +1,6 @@
 # Chief of Staff Skills Kit — Quick Start
 
-**Version 1.1 · December 2026 · Created by Ryan Foote**
+**Version 1.2 · December 2026 · Created by Ryan Foote**
 
 Skills that make your AI assistant work like a sharp deputy who knows your principal: it preps their meetings, keeps track of every commitment, frames decisions so they get made, drafts in their voice and sorts the requests that land on their desk.
 
