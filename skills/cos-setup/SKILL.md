@@ -1,10 +1,10 @@
 ---
 name: cos-setup
-description: Guided setup interview for the Chief of Staff Skills Kit. Interviews a chief of staff about their principal (priorities, decision rights, voice, key relationships, preferences) and generates a personalized principal-profile skill that every other skill in the kit reads. Use this when the user says set up, get started, run setup, configure the kit, or onboard, when they want to update or refresh their principal profile, when they start working for a new principal, or when another kit skill reports that no principal profile is installed.
+description: Guided setup interview for the Chief of Staff Skills Kit. Interviews a chief of staff about their principal (priorities, decision rights, voice, key relationships, preferences) and generates a personalized principal-profile skill that every other skill in the kit reads. Use this when the user says set up, get started, run setup, configure the kit, or onboard, when they want to update or refresh their principal profile, when they start working for a new principal, when they want to add another executive they support or draft for, or when another kit skill reports that no principal profile is installed.
 license: CC-BY-4.0
 metadata:
   author: "Ryan Foote"
-  version: "1.0"
+  version: "1.1"
   kit: "Chief of Staff Skills Kit"
 ---
 
@@ -16,8 +16,8 @@ A good chief of staff carries a detailed model of their principal in their head.
 
 ## Before you start
 
-Check whether a `principal-profile` skill or a `principal-profile.md` file is already available.
-- If one exists, ask whether they want to **update** it (go to "Updating an existing profile") or **start fresh** (for example, a new principal).
+Check whether a `principal-profile` skill, any `principal-profile-[firstname]` skills, or a `principal-profile.md` file are already available.
+- If one exists, ask whether they want to **update** it (go to "Updating an existing profile"), **start fresh** (for example, a new principal), or **add another executive** (go to "Adding another executive").
 - If none exists, run a new setup.
 
 ## Running a new setup
@@ -67,7 +67,7 @@ When the interview is done, write the profile using the exact structure in `refe
 See `references/example-profile.md` for what a finished profile looks like.
 
 ### 6. Deliver the profile as a skill
-The profile becomes its own skill called `principal-profile`: a folder named `principal-profile` containing one `SKILL.md` (the profile text). Deliver it the best way your environment allows:
+The profile becomes its own skill called `principal-profile` (or `principal-profile-[firstname]` for an additional executive): a folder with that name containing one `SKILL.md` (the profile text). Deliver it the best way your environment allows:
 1. If you can save or propose skills directly for the user, do that.
 2. Otherwise, if you can create files, create the `principal-profile/SKILL.md` folder, zip it (the zip should contain the `principal-profile` folder), and give the user the file to install the same way they installed this kit.
 3. Otherwise, give them the full text in one code block and tell them: create a folder named `principal-profile`, save the text inside it as `SKILL.md`, and install it like the other kit skills.
@@ -84,6 +84,29 @@ End with:
 - If section 11 has questions, give them the list again as its own short message they can take into their next one-on-one. Suggest updating the profile right after that conversation.
 - A reminder that they can say "update my principal profile" any time.
 
+## Adding another executive
+
+Many chiefs of staff support more than one leader, or get asked to draft for someone else: the CFO's section of the all-hands, a co-founder's note, a peer executive's announcement. Each executive gets their own profile, so the skills never mix up one person's voice, relationships or confidential topics with another's.
+
+**Name it.** The main principal keeps `principal-profile`. Each additional executive gets `principal-profile-[firstname]`, in lower case, such as `principal-profile-dev`. If two executives share a first name, add a last initial: `principal-profile-dev-k`. The `name` field, the folder name and the zip all use the same name.
+
+**Offer two depths:**
+- **Full profile.** The same interview as a new setup, for someone the chief of staff works for regularly. Use the same template.
+- **Short profile (about 5 minutes).** For someone they only draft for occasionally. Ask for:
+  1. Their name, title and how they relate to the main principal (section 1, one or two lines).
+  2. Two or three things they've written, ideally for different audiences. Build section 5 (voice) from these, exactly as in the full interview: openings, sentence length, hedging, sign-offs, words they never use.
+  3. Who they write to most (section 6, the main audiences only).
+  4. Anything off-limits or sensitive for them (section 9).
+  5. Who confirms their commitments: the executive directly, their assistant, or their chief of staff (section 10, one line).
+
+  Mark every other section `_Not yet captured._`, and add this line under the title: "Short profile: voice, audiences and confidentiality only." The other skills will then use their defaults for everything else.
+
+**The description line names them,** so the profile loads when the user mentions them: "Working profile of [NAME], [TITLE] at [ORGANIZATION], kept by [CHIEF OF STAFF]. Load this for any work done for or as [FIRST NAME], including drafts in their voice." The same rule applies as for the main profile: no colons.
+
+**Keep them separate.** Never copy content from one executive's profile into another's. Organization-wide rules, such as regulated information or public records, belong in each profile that needs them.
+
+Deliver it as in step 6, using the new name. Close with one line on how to use it: "Mention [first name] when you ask for work, for example 'Draft Dev's section of the all-hands.'"
+
 ## Updating an existing profile
 
 Load the current profile. If section 11 has open questions or the profile has `(inferred)` items, start there: ask which questions they now have answers to, replace the markers, remove answered items from section 11, and confirm or correct the inferred items. Then ask what else has changed. Common triggers: a new quarter (priorities), a reorg (relationships, decision rights), feedback that drafts don't sound right (voice). Re-run only the affected sections from the interview guide, show the changed sections, update the "Last updated" and "Review by" dates, and deliver the updated profile as in step 6.
@@ -91,6 +114,6 @@ Load the current profile. If section 11 has open questions or the profile has `(
 If the "Review by" date has passed, mention it and offer a quick refresh of sections 2 (priorities) and 6 (relationships), since those go stale fastest.
 
 ## When you're stuck
-- **The user supports more than one principal:** set up one profile at a time. Name the second one `principal-profile-[firstname]` and tell the user to mention the principal's name when asking for work.
+- **The user supports more than one principal:** set up one profile at a time, starting with the person they work for most. Add the others as in "Adding another executive". If there are several profiles, ask which one to update before starting.
 - **The user is brand new in the role and doesn't know the answers yet:** run whichever mode they choose, mark unknowns `_To confirm._`, and build the section 11 question list as you go. New chiefs of staff often find that list as useful as the profile itself, because it's a ready-made agenda for their next one-on-one.
 - **The user wants to skip setup entirely:** that's fine. The other skills work without a profile, just less tailored. Point out that even quick mode makes a noticeable difference.
