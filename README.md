@@ -16,12 +16,15 @@ Generic AI tools don't know your principal, so their drafts sound like nobody an
 | **cos-briefing-pack** | Meeting briefs and daily or weekly packs, bottom line first |
 | **cos-action-ledger** | Decisions and actions from your notes, each with one owner and a date, plus a weekly sweep of what's slipping |
 | **cos-decision-memo** | One-page decision memos with real options and the dissent in plain view, plus a red-team mode |
+| **cos-voice-drafting** | Replies, all-hands remarks and Q&A prep, announcements and board notes in your principal's voice, with every promise, date and number checked before it reaches you |
 
 ## Get started
 
 1. Download the kit and unzip it.
-2. Install the four skills. In Claude: **Customize → Skills → + → Create skill → Upload a skill**, one zip at a time from the `install` folder. Other AI tools that support Agent Skills: copy the folders from `skills` into your tool's skills folder.
+2. Install the skills. In Claude: **Customize → Skills → + → Create skill → Upload a skill**, one zip at a time from the `install` folder. Other AI tools that support Agent Skills: copy the folders from `skills` into your tool's skills folder.
 3. Start a new conversation and say **"Run setup."**
+
+Support more than one executive? Setup can add a profile for each, including a five-minute short profile for someone you only draft for now and then.
 
 Full instructions are in [QUICK-START.md](QUICK-START.md).
 
